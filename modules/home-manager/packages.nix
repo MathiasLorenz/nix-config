@@ -77,7 +77,7 @@ in
       enableFishIntegration = true;
       settings = {
         theme = "Dracula+";
-        font-family = "Hack Nerd Font";
+        font-family = "Iosevka Nerd Font Mono";
         font-size = 11;
       };
     };
