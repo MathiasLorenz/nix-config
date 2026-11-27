@@ -76,6 +76,7 @@ in
       enableBashIntegration = true;
       enableFishIntegration = true;
       settings = {
+        auto-update = "off";
         theme = "Dracula+";
         font-family = "Iosevka Nerd Font Mono";
         font-size = 11;
