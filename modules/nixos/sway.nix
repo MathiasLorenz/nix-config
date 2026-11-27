@@ -15,6 +15,9 @@
   # login manager unless it is also enabled here...
   programs.sway = {
     enable = true;
+    # Don't install the default extra packages (foot, wmenu, pulseaudio, ...);
+    # everything the sway config needs is installed via home-manager.
+    extraPackages = [ ];
   };
 
   xdg.portal = {
