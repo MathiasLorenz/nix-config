@@ -78,7 +78,7 @@ in
       settings = {
         auto-update = "off";
         theme = "Dracula+";
-        font-family = "Iosevka Nerd Font Propo";
+        font-family = "Iosevka Nerd Font";
         font-size = 13;
       };
     };
