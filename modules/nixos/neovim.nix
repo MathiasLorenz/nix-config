@@ -38,7 +38,7 @@
     black
     docker-compose-language-service
     dockerfile-language-server
-    hadolint
+    # hadolint # Disabled due to a build failure, also not used a lot, is pretty cool though
     helm-ls
     lua-language-server
     vscode-json-languageserver
