@@ -14,6 +14,7 @@ in
     ../../modules/home-manager/sway.nix
     ../../modules/home-manager/waybar.nix
     ../../modules/home-manager/mime-apps.nix
+    ../../modules/home-manager/thunar.nix
     ../../modules/home-manager/ai/ai.nix
   ];
 

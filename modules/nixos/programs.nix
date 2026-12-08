@@ -18,6 +18,15 @@
       enable = true;
       openFirewall = true;
     };
+
+    # GUI file manager (e.g. for drag and drop into 1Password)
+    thunar.enable = true;
+    xfconf.enable = true; # persist Thunar settings
+  };
+
+  services = {
+    gvfs.enable = true; # trash, removable media and network mounts in Thunar
+    tumbler.enable = true; # thumbnails in Thunar
   };
 
   nixpkgs.config.allowUnfreePredicate =
