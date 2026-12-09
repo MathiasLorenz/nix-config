@@ -50,6 +50,7 @@
     nixfmt
     # prettier
     zls
+    yamlfmt
 
     # python
     python3Packages.debugpy
