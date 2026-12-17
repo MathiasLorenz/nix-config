@@ -145,6 +145,7 @@ in
     kubectl
     kubectl-cnpg
     k9s
+    sofka
     google-cloud-sdk-with-gke-auth
     kubeconform
 
