@@ -83,6 +83,12 @@ in
       };
     };
 
+    lazygit = {
+      enable = true;
+      enableFishIntegration = true;
+      # Maybe needs update: method: never in settings, apply if it still asks for it on new versions
+    };
+
   };
 
   # The home.packages option allows you to install Nix packages into your

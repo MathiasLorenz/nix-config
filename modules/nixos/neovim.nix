@@ -27,7 +27,6 @@
     chafa
     nodejs
     cargo
-    lazygit
     ripgrep
     fd
 
